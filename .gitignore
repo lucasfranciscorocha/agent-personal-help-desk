@@ -1,0 +1,12 @@
+# Pastas de ambiente e caches
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Notebooks e Checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+personal_help_desk/templates_email/.DS_Store
